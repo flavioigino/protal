@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="nera imob">
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="4"/>
+  <polyline points="30,96 30,54 64,26 98,54 98,67" fill="none" stroke="#0F172A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="98" cy="93" r="10" fill="#1463F3"/>
+</svg>

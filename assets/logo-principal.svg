@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 128" role="img" aria-label="nera imob">
+  <polyline points="24,104 24,52 64,18 104,52 104,68" fill="none" stroke="#0F172A" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="104" cy="100" r="11" fill="#1463F3"/>
+  <text x="136" y="101" font-family="Outfit,sans-serif" font-weight="800" font-size="88" letter-spacing="-3" fill="#0F172A">nera</text>
+  <text x="326" y="101" font-family="Outfit,sans-serif" font-weight="300" font-size="88" letter-spacing="-1.5" fill="#0F172A">imob</text>
+</svg>

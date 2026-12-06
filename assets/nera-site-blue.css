@@ -1,0 +1,849 @@
+/* ============================================================================
+   NERA IMOB — IDENTIDADE VISUAL SITE.PNG + DESIGN_SYSTEM_AND_UX_UI.md
+   Preserva 100% do desenho e linha editorial do site,
+   aplicando a paleta e distribuição de cores exatas de site.png:
+   - Azul Marinho (Logomarca/Símbolo/Títulos): #0f172a
+   - Azul Primário (Círculo/CTAs/Destaques):   #1463f3 / #1d4ed8
+   - Superfícies: #ffffff | #eff4fb | #fff1b8 (Hero e Faixa 05 · Decidir)
+   - Tipografia do manual da marca: Outfit + Manrope + JetBrains Mono
+   ============================================================================ */
+
+:root {
+  --green: #1463f3;
+  --deep: #0f172a;
+  --yellow: #1463f3;
+  --blue: #1463f3;
+  --cream: #eff4fb;
+  --mist: #eff4fb;
+  --ink: #0f172a;
+  --muted: #475569;
+  --line: #e2e8f0;
+  --white: #ffffff;
+  --warm-band: #fff1b8;
+  --warm-band-top: #fff1b8;
+}
+
+body {
+  color: #0f172a;
+  background: #ffffff;
+  font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+h1, h2, h3, h4, .price, .beatno, .step-num {
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #0f172a;
+}
+
+/* ---------- HEADER BRANCO LIMPO (conforme site.png) ---------- */
+.header {
+  background: rgba(255, 255, 255, 0.96) !important;
+  backdrop-filter: blur(10px);
+  color: #0f172a !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+}
+
+.header .links a {
+  color: #334155 !important;
+}
+.header .links a:hover,
+.header .links a[aria-current="page"] {
+  color: #1463f3 !important;
+}
+
+.header .login-link {
+  color: #0f172a !important;
+}
+.header .login-link:hover {
+  color: #1463f3 !important;
+}
+.header .login-link svg {
+  stroke: #1463f3 !important;
+}
+
+.header .mobile-toggle {
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+  background: #ffffff !important;
+}
+
+@media (max-width: 960px) {
+  .header .links {
+    background: #ffffff !important;
+    border-bottom: 1px solid #e2e8f0;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  }
+}
+
+/* ---------- BOTÕES NO NOVO PADRÃO AZUL #1463F3 ---------- */
+.btn-yellow,
+.btn-green {
+  background: #1463f3 !important;
+  color: #ffffff !important;
+  border-color: #1463f3 !important;
+}
+.btn-yellow:hover,
+.btn-green:hover {
+  background: #1d4ed8 !important;
+  border-color: #1d4ed8 !important;
+  color: #ffffff !important;
+}
+
+.plan-checkout-form {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  display: block;
+}
+.plan-checkout-form .btn {
+  width: 100%;
+  cursor: pointer;
+  font-family: inherit;
+  justify-content: center;
+}
+
+.btn-outline {
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+  background: rgba(255, 255, 255, 0.88) !important;
+}
+.btn-outline:hover {
+  border-color: #1463f3 !important;
+  color: #1463f3 !important;
+  background: #ffffff !important;
+}
+
+.btn-outline-dark {
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+  background: #ffffff !important;
+}
+.btn-outline-dark:hover {
+  border-color: #1463f3 !important;
+  color: #1463f3 !important;
+}
+
+/* Botões dentro de blocos azuis sólidos */
+.price-card.popular .btn,
+.cta-panel .btn-yellow,
+.dark-sec .btn-yellow,
+.pdark .btn-yellow,
+.internal-hero.ih-night .btn-yellow {
+  background: #ffffff !important;
+  color: #1463f3 !important;
+  border-color: #ffffff !important;
+}
+.price-card.popular .btn:hover,
+.cta-panel .btn-yellow:hover,
+.dark-sec .btn-yellow:hover,
+.pdark .btn-yellow:hover {
+  background: #eff6ff !important;
+  color: #1d4ed8 !important;
+}
+
+.cta-panel .btn-outline,
+.dark-sec .btn-outline,
+.pdark .btn-outline,
+.internal-hero.ih-night .btn-outline {
+  background: rgba(255, 255, 255, 0.14) !important;
+  color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.45) !important;
+}
+.cta-panel .btn-outline:hover,
+.dark-sec .btn-outline:hover,
+.pdark .btn-outline:hover {
+  background: rgba(255, 255, 255, 0.24) !important;
+  color: #ffffff !important;
+}
+
+/* ---------- HERO PRINCIPAL (amarelo claro liso #FFF1B8, SEM grid) ---------- */
+.hero,
+.hero.fx,
+.hero.fx.live {
+  background: #fff1b8 !important;
+  background-color: #fff1b8 !important;
+  background-image: none !important;
+  animation: none !important;
+  color: #0f172a !important;
+  border-bottom: none !important;
+}
+.hero.fx::before,
+.hero.fx::after,
+.hero.fx.live::before,
+.hero.fx.live::after {
+  display: none !important;
+  content: none !important;
+  background: none !important;
+  background-image: none !important;
+}
+.hero .mk-hero .mkp {
+  stroke: rgba(15, 23, 42, 0.05) !important;
+}
+.hero .mk-hero .mkd {
+  fill: rgba(20, 99, 243, 0.18) !important;
+}
+.hero h1,
+.hero h1 .yellow {
+  color: #0f172a !important;
+}
+.hero p,
+.hero .lead,
+.hero .hero-meta,
+.hero .hero-checks,
+.hero .trust-line,
+.hero .trust-line span,
+.hero .chips span {
+  color: #334155 !important;
+}
+.hero .trust-line b {
+  color: #1463f3 !important;
+}
+.hero .eyebrow,
+.hero .eyebrow.light {
+  color: #1463f3 !important;
+}
+.hero .eyebrow::before,
+.eyebrow::before {
+  background: #1463f3 !important;
+}
+.eyebrow {
+  color: #1463f3 !important;
+}
+
+/* ---------- HERO INTERNO (Imobiliária / Corretor / Preços / Sobre / Contato) ---------- */
+.internal-hero,
+.internal-hero.fx,
+.internal-hero.fx.live {
+  background-image: none !important;
+  animation: none !important;
+}
+.internal-hero.fx::before,
+.internal-hero.fx::after {
+  display: none !important;
+}
+.ih-paper::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M18 90V50L50 21L82 50V62' fill='none' stroke='%230f172a' stroke-opacity='.12' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='82' cy='89' r='3.6' fill='%231463f3'/%3E%3C/svg%3E") !important;
+}
+.internal-hero.ih-green {
+  background: #eff4fb !important;
+  color: #0f172a !important;
+  border-bottom: 1px solid #dbe6f6;
+}
+.internal-hero.ih-green h1,
+.internal-hero.ih-green h2 {
+  color: #0f172a !important;
+}
+.internal-hero.ih-green p,
+.internal-hero.ih-green li {
+  color: #334155 !important;
+}
+.internal-hero.ih-green .eyebrow {
+  color: #1463f3 !important;
+}
+
+.internal-hero.ih-gold {
+  background: #fff1b8 !important;
+  color: #0f172a !important;
+  border-bottom: none;
+}
+.internal-hero.ih-gold h1,
+.internal-hero.ih-gold p {
+  color: #0f172a !important;
+}
+
+.internal-hero.ih-night {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #1463f3 100%) !important;
+  color: #ffffff !important;
+}
+.internal-hero.ih-night h1,
+.internal-hero.ih-night .eyebrow {
+  color: #ffffff !important;
+}
+.internal-hero.ih-night p {
+  color: #dbeafe !important;
+}
+
+/* ---------- DISTRIBUIÇÃO EXATA DE CORES DAS SEÇÕES DA HOME (conforme site.png) ---------- */
+.section {
+  background-color: #ffffff;
+  background-image: none !important;
+  animation: none !important;
+}
+
+.section.cream,
+.section.mist {
+  background-color: #eff4fb !important;
+  background-image: none !important;
+  animation: none !important;
+}
+
+#imaginar,
+#imaginar.section,
+#imaginar.section.mist {
+  background-color: #ffffff !important;
+  background-image: none !important;
+}
+
+#integracao-portais,
+.section.portal-section {
+  background-color: #eff4fb !important;
+  background-image: none !important;
+}
+
+.section.band-yellow,
+#decidir.section.band-yellow {
+  background: #fff1b8 !important;
+  background-color: #fff1b8 !important;
+  background-image: none !important;
+  animation: none !important;
+  color: #0f172a !important;
+  border-top: none !important;
+  border-bottom: none !important;
+}
+.section.band-yellow h2,
+.section.band-yellow h3,
+.section.band-yellow p,
+.section.band-yellow li,
+.section.band-yellow b {
+  color: #0f172a !important;
+}
+.section.band-yellow .eyebrow {
+  color: #1463f3 !important;
+}
+.section.band-yellow .beatno,
+.section.band-yellow .flow-num,
+.section.band-yellow .tl-n {
+  color: rgba(20, 99, 243, 0.34) !important;
+}
+
+/* ---------- 01 · RECONHECER (.prob conforme print: apenas borda esquerda azul #1463F3, fundo branco, sombra suave e título #0F172A) ---------- */
+.prob,
+.prob.reveal,
+.prob.reveal.visible {
+  background: #ffffff !important;
+  border: 0 !important;
+  border-top: 0 !important;
+  border-right: 0 !important;
+  border-bottom: 0 !important;
+  border-left: 4px solid #1463f3 !important;
+  border-radius: 18px !important;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06) !important;
+  color: #64748b !important;
+}
+.prob b,
+.prob h3,
+.prob h4,
+.prob strong,
+.prob.reveal b,
+.prob.reveal.visible b {
+  color: #0f172a !important;
+}
+
+/* ---------- COMPONENTES DE DESTAQUE EM AZUL #1463F3 ---------- */
+.ocore {
+  background: #1463f3 !important;
+  box-shadow: 0 22px 54px rgba(20, 99, 243, 0.32) !important;
+}
+.ocore img {
+  width: 54% !important;
+  height: auto !important;
+  display: block;
+}
+.orb .ring {
+  border-color: rgba(20, 99, 243, 0.16) !important;
+}
+.orb .nd {
+  background: #ffffff !important;
+  border-color: #e2e8f0 !important;
+  color: #0f172a !important;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.07) !important;
+}
+
+/* Seis áreas ("Tudo conectado"): 1º card e hover em azul sólido #1463F3 com texto e ícones brancos */
+.feature .icon {
+  background: #eff6ff !important;
+  color: #1463f3 !important;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+.tile.featured,
+.feature-card.featured,
+.cols3 > .tile:first-child,
+.feature-grid > .feature:first-child,
+.feature-grid > .feature:hover,
+.feature:hover {
+  background: #1463f3 !important;
+  border-color: #1463f3 !important;
+  color: #ffffff !important;
+  box-shadow: 0 20px 44px -18px rgba(20, 99, 243, 0.5) !important;
+}
+.cols3 > .tile:first-child h3,
+.cols3 > .tile:first-child .ic,
+.feature-grid > .feature:first-child h3,
+.feature-grid > .feature:hover h3,
+.feature:hover h3,
+.tile.featured h3 {
+  color: #ffffff !important;
+}
+.feature-grid > .feature:first-child .icon,
+.feature-grid > .feature:hover .icon,
+.feature:hover .icon {
+  background: rgba(255, 255, 255, 0.18) !important;
+  color: #ffffff !important;
+}
+.feature-grid > .feature:first-child .icon svg,
+.feature-grid > .feature:hover .icon svg,
+.feature:hover .icon svg {
+  stroke: #ffffff !important;
+  color: #ffffff !important;
+}
+.cols3 > .tile:first-child p,
+.feature-grid > .feature:first-child p,
+.feature-grid > .feature:hover p,
+.feature:hover p,
+.tile.featured p {
+  color: #ffffff !important;
+}
+
+.tile, .step, .blog-card, .price-card, .feature {
+  border-color: #e2e8f0 !important;
+}
+
+/* Bolinhas numeradas 1..6 em azul #1463F3 */
+.step .num,
+.step-num,
+.steps .step::before,
+.snum {
+  background: #1463f3 !important;
+  color: #ffffff !important;
+}
+
+/* Portal Art em azul #1463F3 + Novo Símbolo Nera Imob */
+.portal-art {
+  background: linear-gradient(135deg, #1463f3 0%, #1d4ed8 100%) !important;
+}
+.portal-art::before {
+  background: #3b82f6 !important;
+  opacity: 0.45 !important;
+}
+.portal-center {
+  background: #ffffff !important;
+  color: #0f172a !important;
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.22) !important;
+  gap: 6px;
+}
+.portal-logo-img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 2px;
+}
+.portal-node {
+  color: #0f172a !important;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.16) !important;
+}
+.portal-art .portal-node span {
+  background: #eff6ff !important;
+  color: #1463f3 !important;
+}
+.portal-pulse {
+  border-color: rgba(255, 255, 255, 0.35) !important;
+}
+
+/* Audience cards */
+.aud-card:first-child {
+  background: #fff1b8 !important;
+  color: #0f172a !important;
+}
+.aud-card:last-child,
+.aud-card.blue {
+  background: #dce9fc !important;
+  color: #0f172a !important;
+}
+.aud-card h3,
+.aud-card p {
+  color: #0f172a !important;
+}
+.aud-card .aud-arrow,
+.aud-card .go {
+  background: #1463f3 !important;
+  color: #ffffff !important;
+}
+
+/* Planos & Preços (.price-switch SEM fundo e SEM borda) */
+.price-switch {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+.price-switch button {
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  color: #475569 !important;
+  cursor: pointer;
+}
+.price-switch button[aria-pressed="true"] {
+  background: #1463f3 !important;
+  border-color: #1463f3 !important;
+  color: #ffffff !important;
+}
+.price-card {
+  background: #ffffff !important;
+  color: #0f172a !important;
+}
+.price-card .price {
+  color: #0f172a !important;
+}
+.price-card .mcount {
+  background: #eff6ff !important;
+  color: #1463f3 !important;
+}
+.price-card.popular {
+  background: linear-gradient(160deg, #1463f3 0%, #1d4ed8 100%) !important;
+  border-color: #1463f3 !important;
+  color: #ffffff !important;
+  box-shadow: 0 24px 54px -20px rgba(20, 99, 243, 0.48) !important;
+}
+.price-card.popular h3,
+.price-card.popular .price,
+.price-card.popular .price small,
+.price-card.popular .charge,
+.price-card.popular p,
+.price-card.popular li {
+  color: #ffffff !important;
+}
+.price-card.popular .mcount {
+  background: rgba(255, 255, 255, 0.18) !important;
+  color: #ffffff !important;
+}
+
+/* Cards azuis sólidos (.pdark e .cta-panel) */
+.pdark,
+.dark-sec,
+.cta-panel,
+.cta-panel.fx,
+.support-card,
+[style*="background:#014c3c"],
+[style*="background: #014c3c"] {
+  background: linear-gradient(135deg, #1463f3 0%, #1d4ed8 100%) !important;
+  background-image: linear-gradient(135deg, #1463f3 0%, #1d4ed8 100%) !important;
+  color: #ffffff !important;
+}
+.pdark h2,
+.pdark h3,
+.pdark .eyebrow,
+.pdark b,
+.dark-sec h2,
+.dark-sec h3,
+.dark-sec .eyebrow,
+.cta-panel h2,
+.cta-panel .eyebrow {
+  color: #ffffff !important;
+}
+.pdark p,
+.pdark li,
+.dark-sec p,
+.cta-panel p {
+  color: #dbeafe !important;
+}
+.pdark .eyebrow::before,
+.cta-panel .eyebrow::before,
+.dark-sec .eyebrow::before {
+  background: #ffffff !important;
+}
+.pdark li::before {
+  background: #ffffff !important;
+  color: #1463f3 !important;
+}
+.pdark .sup-list span {
+  background: rgba(255, 255, 255, 0.16) !important;
+  border-color: rgba(255, 255, 255, 0.34) !important;
+  color: #ffffff !important;
+}
+
+/* Blog cards (WordPress push) */
+.blog-card {
+  background: #ffffff !important;
+  overflow: hidden;
+}
+.blog-visual {
+  background: #eaf1ff !important;
+  color: #1463f3 !important;
+  overflow: hidden;
+  padding: 0;
+}
+.blog-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.blog-card:nth-child(2) .blog-visual {
+  background: #fff1b8 !important;
+  color: #0f172a !important;
+}
+.blog-card:nth-child(3) .blog-visual {
+  background: #e6eeff !important;
+  color: #1463f3 !important;
+}
+.blog-content small {
+  color: #1463f3 !important;
+}
+.blog-content a {
+  color: #1463f3 !important;
+  font-weight: 700;
+}
+
+/* Callouts & Stage */
+.co .ci {
+  background: #1463f3 !important;
+  color: #ffffff !important;
+}
+.co {
+  border-color: #e2e8f0 !important;
+}
+.co b {
+  color: #0f172a !important;
+}
+.rail .rs.on {
+  stroke: #0f172a !important;
+}
+.rail .rd.on {
+  fill: #1463f3 !important;
+}
+.rail a.on {
+  color: #1463f3 !important;
+}
+
+/* ---------- RODAPÉ BRANCO PURO #FFFFFF SEM EFEITOS VISUAIS ---------- */
+.footer,
+.footer-premium,
+footer.footer-premium,
+footer.footer-premium.fx {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  background-image: none !important;
+  animation: none !important;
+  box-shadow: none !important;
+  color: #475569 !important;
+  border-top: 1px solid #e2e8f0;
+}
+.footer::before,
+.footer::after,
+.footer-premium::before,
+.footer-premium::after,
+footer.fx::before,
+footer.fx::after {
+  display: none !important;
+  content: none !important;
+  background: none !important;
+  background-image: none !important;
+  animation: none !important;
+  opacity: 0 !important;
+}
+.footer-premium .footer-cta {
+  border-bottom-color: #e2e8f0 !important;
+}
+.footer-premium .footer-kicker {
+  color: #1463f3 !important;
+}
+.footer-premium .footer-cta h2,
+.footer-premium h3 {
+  color: #0f172a !important;
+}
+.footer-premium .footer-cta p,
+.footer-premium .footer-identity p,
+.footer-premium .footer-navigation a,
+.footer-premium .footer-bottom,
+.footer-premium .footer-bottom a,
+.footer-premium .footer-hours {
+  color: #475569 !important;
+}
+.footer-premium a:hover {
+  color: #1463f3 !important;
+}
+.footer-premium .footer-contact-link {
+  color: #0f172a !important;
+}
+.footer-premium .footer-contact-link span {
+  color: #1463f3 !important;
+}
+.footer-premium .footer-hours {
+  border-top-color: #e2e8f0 !important;
+}
+.footer-premium .footer-hours strong {
+  color: #0f172a !important;
+}
+.footer-premium .footer-socials a {
+  border-color: #e2e8f0 !important;
+  color: #0f172a !important;
+  background: #ffffff !important;
+}
+.footer-premium .footer-socials a:hover {
+  background: #1463f3 !important;
+  border-color: #1463f3 !important;
+  color: #ffffff !important;
+}
+.footer-premium .footer-company {
+  background: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}
+.footer-premium .footer-meta-label {
+  color: #64748b !important;
+}
+.footer-premium .footer-company strong {
+  color: #0f172a !important;
+}
+.footer-premium .footer-bottom {
+  border-top-color: #e2e8f0 !important;
+}
+.footer-premium .mkp {
+  stroke: #0f172a !important;
+}
+.footer-premium .mkd {
+  fill: #1463f3 !important;
+}
+
+/* ---------- SEÇÃO 03 · IMAGINAR (Abas clicáveis acima de qualquer camada) ---------- */
+.telas-showcase {
+  margin-top: 34px;
+  position: relative;
+  z-index: 5;
+}
+
+.telas-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 42px;
+  position: relative;
+  z-index: 6;
+  pointer-events: auto;
+}
+
+.telas-tab {
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  color: #334155;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-family: 'Manrope', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  position: relative;
+  z-index: 6;
+  pointer-events: auto;
+  transition: all 160ms ease;
+}
+
+.telas-tab:hover {
+  border-color: #94a3b8;
+  color: #0f172a;
+}
+
+.telas-tab.is-active {
+  background: #1463f3;
+  border-color: #1463f3;
+  color: #ffffff;
+  box-shadow: 0 8px 20px -6px rgba(20, 99, 243, 0.45);
+}
+
+.telas-stage {
+  display: grid;
+  grid-template-columns: 0.82fr 1.38fr;
+  gap: 44px;
+  align-items: center;
+}
+
+.telas-copy h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(24px, 2.5vw, 32px);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: #0f172a;
+  margin: 0 0 16px;
+}
+
+.telas-copy p {
+  font-size: 15px;
+  line-height: 1.65;
+  color: #475569;
+  margin: 0 0 22px;
+}
+
+.telas-bullets {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.telas-bullets li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #1e293b;
+}
+
+.telas-check {
+  color: #059669;
+  font-weight: 800;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.telas-frame {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  padding: 12px;
+  box-shadow: 0 24px 60px -28px rgba(15, 23, 42, 0.22);
+}
+
+.telas-frame-bar {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 10px 12px;
+  border-bottom: 1px solid #f1f5f9;
+  margin-bottom: 10px;
+}
+
+.telas-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+}
+.telas-dot.r { background: #ff5f57; }
+.telas-dot.y { background: #febc2e; }
+.telas-dot.g { background: #28c840; }
+
+.telas-frame-url {
+  margin-left: 10px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: #64748b;
+}
+
+.telas-frame img {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+  border: 1px solid #f1f5f9;
+}
+
+@media (max-width: 960px) {
+  .telas-stage {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
